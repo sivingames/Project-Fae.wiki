@@ -10,6 +10,10 @@ Godot - Engine <br>
 
 ### Gitflow:
 ![https://computerhalbwissen.de/wp-content/uploads/2017/03/gitflow-update-feature-branch-1.jpg](https://computerhalbwissen.de/wp-content/uploads/2017/03/gitflow-update-feature-branch-1.jpg)
+<br>
+https://www.youtube.com/watch?v=aJnFGMclhU8&t=309s
+
+
 Workflow
 Pull vom aktuellen Master oder Feature Branch, auf eigenem Branch weiter arbeiten, Änderungen stagen, committen, pushen
 
