@@ -3,8 +3,8 @@
 
 ## Tools
 Gdocs - Brainstorm, Ablage <br>
-Git - Github & Gitkraken - Versionskontrolle
-Godot - Engine
+Git - Github & Gitkraken - Versionskontrolle <br>
+Godot - Engine <br>
 
 ## Workflow
 
