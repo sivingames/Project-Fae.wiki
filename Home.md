@@ -1,5 +1,7 @@
 Welcome to the Project-Fae wiki!
 
+![](https://i.ibb.co/sq4XBLs/pfae.png)
+
 Workflow
 Pull vom aktuellen Master oder Feature Branch, auf eigenem Branch weiter arbeiten, Änderungen stagen, committen, pushen
 
