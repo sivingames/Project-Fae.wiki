@@ -6,6 +6,10 @@ Gdocs - Brainstorm, Ablage
 Git - Github & Gitkraken - Versionskontrolle
 Godot - Engine
 
+## Workflow:
+
+Gitflow
+![https://computerhalbwissen.de/wp-content/uploads/2017/03/gitflow-update-feature-branch-1.jpg](https://computerhalbwissen.de/wp-content/uploads/2017/03/gitflow-update-feature-branch-1.jpg)
 Workflow
 Pull vom aktuellen Master oder Feature Branch, auf eigenem Branch weiter arbeiten, Änderungen stagen, committen, pushen
 
